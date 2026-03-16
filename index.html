@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wisdom & Relief Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Wisdom & Relief Manager</h1>
+    <p>Translate • Simplify • Calm</p>
+  </header>
+
+  <section class="upload-box">
+    <h2>Upload Your Notes</h2>
+    <input type="file" id="fileInput">
+    <button onclick="processFile()">Process</button>
+  </section>
+
+  <section id="output"></section>
+
+  <section class="wellness">
+    <h2>Optional Wellness Module</h2>
+    <button onclick="playChant()">Play Calming Audio</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

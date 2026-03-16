@@ -1,0 +1,29 @@
+body {
+  font-family: Arial;
+  background: #f7f7f7;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.upload-box, .wellness {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #3a6ef6;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
